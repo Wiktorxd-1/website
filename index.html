@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#000000">
+    <link rel="icon" href="public/favicon.ico">
+    <title>Wiktor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@800&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="public/main.css">
+</head>
+<body class="bg-black text-white overflow-x-hidden overflow-y-scroll" style="scrollbar-color: #fff2 #000; scrollbar-width: thin;">
+    <div class="md:container md:px-0 mx-auto my-24 px-8 text-white text-xl">
+        <nav class="mb-12 flex flex-wrap items-center gap-x-8 font-bold">
+            <a href="./" class="py-2 flex items-center relative after:absolute after:bottom-0 after:h-0.5 after:bg-white after:rounded after:transition-all after:inset-x-0">
+                Home
+                <svg class="w-5 h-5 ml-2 text-orange-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+                </svg>
+            </a>
+            <a href="projects" class="py-2 flex items-center relative after:absolute after:bottom-0 after:h-0.5 after:bg-white after:rounded after:transition-all after:opacity-0 after:inset-x-1/2 hover:after:opacity-100 hover:after:inset-x-1/4">
+                Projects
+                <svg class="w-5 h-5 ml-2 text-blue-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path d="M7 3a1 1 0 000 2h6a1 1 0 100-2H7zM4 7a1 1 0 011-1h10a1 1 0 110 2H5a1 1 0 01-1-1zM2 11a2 2 0 012-2h12a2 2 0 012 2v4a2 2 0 01-2 2H4a2 2 0 01-2-2v-4z"/>
+                </svg>
+            </a>
+            <a href="skills" class="py-2 flex items-center relative after:absolute after:bottom-0 after:h-0.5 after:bg-white after:rounded after:transition-all after:opacity-0 after:inset-x-1/2 hover:after:opacity-100 hover:after:inset-x-1/4">
+                Skills
+                <svg class="w-5 h-5 ml-2 text-rose-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path d="M11 17a1 1 0 001.447.894l4-2A1 1 0 0017 15V9.236a1 1 0 00-1.447-.894l-4 2a1 1 0 00-.553.894V17zM15.211 6.276a1 1 0 000-1.788l-4.764-2.382a1 1 0 00-.894 0L4.789 4.488a1 1 0 000 1.788l4.764 2.382a1 1 0 00.894 0l4.764-2.382zM4.447 8.342A1 1 0 003 9.236V15a1 1 0 00.553.894l4 2A1 1 0 009 17v-5.764a1 1 0 00-.553-.894l-4-2z"/>
+                </svg>
+            </a>
+            <a href="watchlist" class="py-2 flex items-center relative after:absolute after:bottom-0 after:h-0.5 after:bg-white after:rounded after:transition-all after:opacity-0 after:inset-x-1/2 hover:after:opacity-100 hover:after:inset-x-1/4">
+                Watchlist
+                <svg class="w-5 h-5 ml-2 text-yellow-300" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M5 2a1 1 0 011 1v1h1a1 1 0 010 2H6v1a1 1 0 01-2 0V6H3a1 1 0 010-2h1V3a1 1 0 011-1zm0 10a1 1 0 011 1v1h1a1 1 0 110 2H6v1a1 1 0 11-2 0v-1H3a1 1 0 110-2h1v-1a1 1 0 011-1zM12 2a1 1 0 01.967.744L14.146 7.2 17.5 9.134a1 1 0 010 1.732l-3.354 1.935-1.18 4.455a1 1 0 01-1.933 0L9.854 12.8 6.5 10.866a1 1 0 010-1.732l3.354-1.935 1.18-4.455A1 1 0 0112 2z" clip-rule="evenodd"/>
+                </svg>
+            </a>
+            <a href="music" class="py-2 flex items-center relative after:absolute after:bottom-0 after:h-0.5 after:bg-white after:rounded after:transition-all after:opacity-0 after:inset-x-1/2 hover:after:opacity-100 hover:after:inset-x-1/4">
+                Music
+                <svg class="w-5 h-5 ml-2 text-violet-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path d="M18 3a1 1 0 00-1.196-.98l-10 2A1 1 0 006 5v9.114A4.369 4.369 0 005 14c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V7.82l8-1.6v5.894A4.37 4.37 0 0015 12c-1.657 0-3 .895-3 2s1.343 2 3 2 3-.895 3-2V3z"/>
+                </svg>
+            </a>
+        </nav>
+        <main class="fade-in">
+            <h1 class="heading mb-2">
+                Wiktor! 
+                <svg class="ml-4 h-12 w-12 text-orange-400" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+                    <path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/>
+                </svg>
+            </h1>
+            <p class="mb-4">
+                Hi! I&apos;m Wiktor, a <span class="text-blue-400">developer</span> from <span class="text-rose-400">The Netherlands</span>.
+            </p>
+            <p id="socials-container" class="mb-2 flex flex-wrap gap-2 items-center"></p>
+            <p class="mb-4 text-base text-gray-300">
+                <span id="clock-display">Loading clock...</span>
+            </p>
+            <hr class="mb-4 bg-slate-800 border-none h-0.5" />
+            <div id="discord-card" class="mb-4 text-base leading-snug">
+                <div class="flex gap-4 items-center animate-pulse">
+                    <div class="w-16 h-16 md:w-20 md:h-20 bg-gray-800 rounded-full flex-shrink-0"></div>
+                    <div class="space-y-2 flex-grow">
+                        <div class="h-4 bg-gray-800 rounded w-24"></div>
+                        <div class="h-3 bg-gray-800 rounded w-32"></div>
+                    </div>
+                </div>
+            </div>
+            <div id="spotify-card" class="mb-4">
+                <div class="flex gap-2 items-center text-base leading-snug">
+                    <div class="w-16 h-16 md:w-20 md:h-20 flex-shrink-0 bg-gray-800 rounded-lg animate-pulse"></div>
+                    <div class="basis-full">
+                        <p>Loading Spotify status...</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script>
+        const clockFormatter = new Intl.DateTimeFormat("en-US", {
+            day: "numeric",
+            weekday: "long",
+            year: "numeric",
+            month: "long",
+            hour: "numeric",
+            minute: "numeric",
+            second: "numeric",
+            hour12: false,
+            timeZone: "Europe/Amsterdam",
+            timeZoneName: "short"
+        });
+        
+        function updateClock() {
+            const el = document.getElementById('clock-display');
+            if (el) {
+                el.textContent = clockFormatter.format(Date.now()).replace(" at", " ·");
+            }
+        }
+        updateClock();
+
+        fetch("data/socials.json")
+            .then(res => res.json())
+            .then(socials => {
+                const container = document.getElementById("socials-container");
+                if (!container) return;
+                container.innerHTML = "";
+                socials.forEach(social => {
+                    const isUrl = social.image.startsWith("http://") || social.image.startsWith("https://") || social.image.startsWith("/");
+                    const imgUrl = isUrl ? social.image : "/public/images/" + social.image;
+                    const link = document.createElement("a");
+                    link.href = social.url;
+                    link.target = "_blank";
+                    link.rel = "noopener noreferrer";
+                    link.className = "w-6 h-6 hover:opacity-80 transition flex items-center justify-center";
+                    link.title = social.name;
+                    if (social.image.endsWith(".svg")) {
+                        fetch(imgUrl)
+                            .then(r => r.text())
+                            .then(svgText => {
+                                const parser = new DOMParser();
+                                const doc = parser.parseFromString(svgText, "image/svg+xml");
+                                const svg = doc.querySelector("svg");
+                                if (svg) {
+                                    svg.setAttribute("width", "24");
+                                    svg.setAttribute("height", "24");
+                                    svg.setAttribute("class", "w-6 h-6");
+                                    svg.style.color = "#ffffff";
+                                    svg.setAttribute("fill", "currentColor");
+                                    svg.querySelectorAll("*").forEach(el => {
+                                        if (el.hasAttribute("fill") && el.getAttribute("fill") !== "none") {
+                                            el.setAttribute("fill", "currentColor");
+                                        }
+                                        if (el.hasAttribute("stroke") && el.getAttribute("stroke") !== "none") {
+                                            el.setAttribute("stroke", "currentColor");
+                                        }
+                                        if (el.style.fill && el.style.fill !== "none") {
+                                            el.style.fill = "currentColor";
+                                        }
+                                        if (el.style.stroke && el.style.stroke !== "none") {
+                                            el.style.stroke = "currentColor";
+                                        }
+                                    });
+                                    link.appendChild(svg);
+                                } else {
+                                    const img = document.createElement("img");
+                                    img.src = imgUrl;
+                                    img.alt = social.name;
+                                    img.width = 64;
+                                    img.height = 64;
+                                    img.className = "w-6 h-6";
+                                    link.appendChild(img);
+                                }
+                            })
+                            .catch(() => {
+                                const img = document.createElement("img");
+                                img.src = imgUrl;
+                                img.alt = social.name;
+                                img.width = 64;
+                                img.height = 64;
+                                img.className = "w-6 h-6";
+                                link.appendChild(img);
+                            });
+                    } else {
+                        const img = document.createElement("img");
+                        img.src = imgUrl;
+                        img.alt = social.name;
+                        img.width = 64;
+                        img.height = 64;
+                        img.className = "w-6 h-6";
+                        link.appendChild(img);
+                    }
+                    container.appendChild(link);
+                });
+            })
+            .catch(console.error);
+
+        const DISCORD_USER_ID = "697047593334603837";
+        const statusColors = {
+            online: "bg-emerald-500",
+            idle: "bg-amber-400",
+            dnd: "bg-rose-400",
+            offline: "bg-gray-400"
+        };
+        const activityHeaders = {
+            0: "Playing",
+            1: "Streaming",
+            2: "Listening to",
+            3: "Watching",
+            5: "Competing in"
+        };
+        
+        function capitalize(str) {
+            return str.charAt(0).toUpperCase() + str.slice(1);
+        }
+
+        function getAssetUrl(applicationId, imageId) {
+            if (!imageId) return null;
+            if (imageId.startsWith("mp:external/")) {
+                return "https://media.discordapp.net/external/" + imageId.slice(12);
+            }
+            return "https://cdn.discordapp.com/app-assets/" + applicationId + "/" + imageId + ".png";
+        }
+
+        function formatDurationSecs(ms) {
+            const totalSecs = Math.floor(ms / 1000);
+            const secs = totalSecs % 60;
+            const mins = Math.floor(totalSecs / 60) % 60;
+            const hours = Math.floor(totalSecs / 3600);
+            const secStr = secs.toString().padStart(2, "0");
+            const minStr = mins.toString().padStart(2, "0");
+            if (hours > 0) {
+                return hours + ":" + minStr + ":" + secStr;
+            }
+            return mins + ":" + secStr;
+        }
+
+        function tickDiscordTimestamps() {
+            document.querySelectorAll(".discord-timer").forEach(el => {
+                const start = el.getAttribute("data-start");
+                const end = el.getAttribute("data-end");
+                const now = Date.now();
+                if (end) {
+                    const endMs = parseInt(end, 10);
+                    const remaining = endMs - now;
+                    if (remaining <= 0) {
+                        el.textContent = "00:00";
+                    } else {
+                        el.textContent = formatDurationSecs(remaining);
+                    }
+                } else if (start) {
+                    const startMs = parseInt(start, 10);
+                    const elapsed = now - startMs;
+                    if (elapsed < 0) {
+                        el.textContent = "00:00";
+                    } else {
+                        el.textContent = formatDurationSecs(elapsed);
+                    }
+                }
+            });
+        }
+
+        function updateDiscordStatus() {
+            fetch("https://api.lanyard.rest/v1/users/" + DISCORD_USER_ID)
+                .then(res => res.json())
+                .then(data => {
+                    if (!data.success) return;
+                    const lanyard = data.data;
+                    const card = document.getElementById("discord-card");
+                    if (!card) return;
+                    
+                    const avatar = lanyard.discord_user ? lanyard.discord_user.avatar : null;
+                    const avatarUrl = avatar 
+                        ? "https://cdn.discordapp.com/avatars/" + DISCORD_USER_ID + "/" + avatar + "." + (avatar.startsWith("a_") ? "gif" : "webp") + "?size=256"
+                        : null;
+                        
+                    const statusColor = statusColors[lanyard.discord_status] || "bg-gray-400";
+                    const device = lanyard.active_on_discord_mobile ? "Mobile" : "Desktop";
+                    
+                    let html = "";
+                    
+                    html += '<div class="flex gap-4 items-center">';
+                    if (avatarUrl) {
+                        html += `
+                        <div class="w-16 h-16 md:w-20 md:h-20 flex-shrink-0 relative">
+                            <img src="${avatarUrl}" alt="Discord Avatar" width="256" height="256" class="rounded-full" />
+                            <div class="absolute bottom-0.5 right-0.5 w-3 h-3 md:w-4 md:h-4 rounded-full ring-[3px] md:ring-4 ring-black ${statusColor} cursor-pointer group flex justify-center">
+                                <div class="text-sm absolute z-10 mb-1 px-2 py-1 bg-slate-900 opacity-0 group-hover:opacity-100 transition pointer-events-none bottom-full rounded-lg w-max">
+                                    ${capitalize(lanyard.discord_status)} on ${device}
+                                </div>
+                            </div>
+                        </div>`;
+                    } else {
+                        html += '<div class="w-16 h-16 md:w-20 md:h-20 bg-gray-800 rounded-full flex-shrink-0"></div>';
+                    }
+                    
+                    const customStatusActivity = (lanyard.activities || []).find(act => act.type === 4);
+                    let customStatusHtml = "";
+                    if (customStatusActivity) {
+                        let emojiHtml = "";
+                        if (customStatusActivity.emoji) {
+                            if (customStatusActivity.emoji.id) {
+                                const ext = customStatusActivity.emoji.animated ? "gif" : "png";
+                                emojiHtml = '<img src="https://cdn.discordapp.com/emojis/' + customStatusActivity.emoji.id + '.' + ext + '" alt="' + customStatusActivity.emoji.name + '" class="w-5 h-5 inline-block mr-1 align-text-bottom" />';
+                            } else if (customStatusActivity.emoji.name) {
+                                emojiHtml = '<span class="mr-1">' + customStatusActivity.emoji.name + '</span>';
+                            }
+                        }
+                        const stateText = customStatusActivity.state || "";
+                        if (emojiHtml || stateText) {
+                            customStatusHtml = `
+                            <p class="text-sm text-gray-300 flex items-center mt-1">
+                                ${emojiHtml}
+                                <span>${stateText}</span>
+                            </p>`;
+                        }
+                    }
+                    
+                    html += `
+                    <div>
+                        <p class="font-bold text-white text-lg">
+                            ${lanyard.discord_user ? lanyard.discord_user.display_name : ""}
+                            <span class="ml-2 text-sm font-normal text-gray-400">@${lanyard.discord_user ? lanyard.discord_user.username : ""}</span>
+                        </p>
+                        ${customStatusHtml}
+                    </div>
+                    </div>`;
+                    
+                    const otherActivities = (lanyard.activities || []).filter(act => act.type !== 2 && act.type !== 4);
+                    if (otherActivities && otherActivities.length > 0) {
+                        otherActivities.forEach(act => {
+                            const verb = activityHeaders[act.type] || "Playing";
+                            const isYouTube = act.application_id === "755798273763016795" || act.name.toLowerCase() === "youtube";
+                            
+                            let headerIcon = "";
+                            if (act.type === 3) {
+                                headerIcon = `
+                                <svg width="14" height="14" style="width: 14px; height: 14px; color: #b5bac1; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                    <line x1="8" y1="21" x2="16" y2="21"></line>
+                                    <line x1="12" y1="17" x2="12" y2="21"></line>
+                                </svg>`;
+                            } else if (act.type === 0) {
+                                headerIcon = `
+                                <svg width="14" height="14" style="width: 14px; height: 14px; color: #b5bac1; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="6" width="20" height="12" rx="2" ry="2"></rect>
+                                    <line x1="6" y1="12" x2="10" y2="12"></line>
+                                    <line x1="8" y1="10" x2="8" y2="14"></line>
+                                    <line x1="15" y1="12" x2="15.01" y2="12"></line>
+                                    <line x1="18" y1="12" x2="18.01" y2="12"></line>
+                                </svg>`;
+                            }
+                            
+                            const headerHtml = `
+                            <div style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: #b5bac1; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 12px;">
+                                <span>${verb} ${act.name}</span>
+                                ${headerIcon}
+                            </div>`;
+                            
+                            let assetHtml = "";
+                            if (act.assets) {
+                                const largeUrl = getAssetUrl(act.application_id, act.assets.large_image);
+                                const smallUrl = getAssetUrl(act.application_id, act.assets.small_image);
+                                
+                                const containerStyle = isYouTube 
+                                    ? "width: 80px; height: 45px; flex-shrink: 0; position: relative;" 
+                                    : "width: 48px; height: 48px; flex-shrink: 0; position: relative;";
+                                    
+                                if (largeUrl && smallUrl) {
+                                    assetHtml = `
+                                    <div style="${containerStyle}">
+                                        <img src="${largeUrl}" alt="${act.assets.large_text || ""}" title="${act.assets.large_text || ""}" style="width: 100%; height: 100%; border-radius: 4px; object-fit: cover;" />
+                                        <div style="position: absolute; bottom: -6px; right: -6px; width: 24px; height: 24px; border-radius: 50%; background-color: #111214; display: flex; align-items: center; justify-content: center; border: 1.5px solid #111214;">
+                                            <img src="${smallUrl}" alt="${act.assets.small_text || ""}" style="width: 14px; height: 14px; object-fit: contain;" />
+                                        </div>
+                                    </div>`;
+                                } else if (largeUrl) {
+                                    assetHtml = `
+                                    <div style="${containerStyle}">
+                                        <img src="${largeUrl}" alt="${act.assets.large_text || ""}" title="${act.assets.large_text || ""}" style="width: 100%; height: 100%; border-radius: 4px; object-fit: cover;" />
+                                    </div>`;
+                                } else if (smallUrl) {
+                                    assetHtml = `
+                                    <div style="${containerStyle} display: flex; align-items: center; justify-content: center;">
+                                        <img src="${smallUrl}" alt="${act.assets.small_text || ""}" title="${act.assets.small_text || ""}" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;" />
+                                    </div>`;
+                                }
+                            }
+                            
+                            let timeHtml = "";
+                            if (act.timestamps) {
+                                const start = act.timestamps.start;
+                                const end = act.timestamps.end;
+                                const startMs = start ? (start < 1000000000000 ? start * 1000 : start) : "";
+                                const endMs = end ? (end < 1000000000000 ? end * 1000 : end) : "";
+                                timeHtml = `
+                                <div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #23a55a; margin-top: 6px;">
+                                    <svg width="14" height="14" style="width: 14px; height: 14px; color: #23a55a; flex-shrink: 0;" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                                    </svg>
+                                    <span class="discord-timer font-semibold" data-start="${startMs}" data-end="${endMs}" style="font-weight: 600;">Calculating...</span>
+                                </div>`;
+                            }
+                            
+                            let buttonsHtml = "";
+                            if (act.buttons && act.buttons.length > 0) {
+                                let largeUrl = act.assets ? getAssetUrl(act.application_id, act.assets.large_image) : "";
+                                let videoId = "";
+                                if (largeUrl && largeUrl.includes("i.ytimg.com/vi/")) {
+                                    const parts = largeUrl.split("i.ytimg.com/vi/");
+                                    if (parts.length > 1) {
+                                        videoId = parts[1].split("/")[0];
+                                    }
+                                }
+                                
+                                buttonsHtml = '<div style="display: flex; gap: 8px; width: 100%; margin-top: 16px;">';
+                                act.buttons.forEach(btn => {
+                                    let btnUrl = "#";
+                                    if (isYouTube) {
+                                        if (btn.toLowerCase().includes("video") && videoId) {
+                                            btnUrl = "https://www.youtube.com/watch?v=" + videoId;
+                                        } else if (btn.toLowerCase().includes("channel") && act.state) {
+                                            btnUrl = "https://www.youtube.com/results?search_query=" + encodeURIComponent(act.state);
+                                        } else {
+                                            btnUrl = "https://www.youtube.com/results?search_query=" + encodeURIComponent(act.details || act.name);
+                                        }
+                                    } else {
+                                        btnUrl = "https://www.google.com/search?q=" + encodeURIComponent(act.name + " " + btn);
+                                    }
+                                    
+                                    buttonsHtml += `
+                                    <a href="${btnUrl}" target="_blank" rel="noopener noreferrer" style="flex: 1; padding: 8px 12px; text-align: center; font-size: 13px; font-weight: 600; border-radius: 4px; background-color: #4e5058; color: #ffffff; transition: background-color 0.2s; text-decoration: none;" onmouseover="this.style.backgroundColor='#6d6f78'" onmouseout="this.style.backgroundColor='#4e5058'">
+                                        ${btn}
+                                    </a>`;
+                                });
+                                buttonsHtml += "</div>";
+                            }
+                            
+                            html += `
+                            <div style="margin-top: 16px; background-color: #111214; border: 1px solid #232428; border-radius: 12px; padding: 16px; width: 100%; max-width: 448px;">
+                                ${headerHtml}
+                                <div style="display: flex; gap: 16px; align-items: start;">
+                                    ${assetHtml}
+                                    <div style="flex-grow: 1; min-width: 0;">
+                                        ${act.details ? `<p style="font-weight: 700; color: #ffffff; font-size: 14px; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin: 0;">${act.details}</p>` : ""}
+                                        ${act.state ? `<p style="font-size: 12px; color: #b5bac1; margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin: 0;">${act.state}</p>` : ""}
+                                        ${timeHtml}
+                                    </div>
+                                </div>
+                                ${buttonsHtml}
+                            </div>`;
+                        });
+                    }
+                    
+                    card.innerHTML = html;
+                    tickDiscordTimestamps();
+                })
+                .catch(console.error);
+        }
+        updateDiscordStatus();
+        setInterval(updateDiscordStatus, 10000);
+        setInterval(() => {
+            updateClock();
+            tickDiscordTimestamps();
+        }, 1000);
+
+        function formatDuration(ms) {
+            const seconds = Math.floor((ms / 1000) % 60).toString().padStart(2, "0");
+            const minutes = Math.floor(ms / 1000 / 60);
+            return `${minutes}:${seconds}`;
+        }
+
+        let spotifyData = null;
+        let playbackInterval = null;
+
+        function updateSpotify() {
+            fetch('api/nowPlaying.php')
+                .then(res => res.json())
+                .then(data => {
+                    spotifyData = data;
+                    renderSpotify();
+                })
+                .catch(console.error);
+        }
+
+        function renderSpotify() {
+            if (playbackInterval) clearInterval(playbackInterval);
+            
+            const container = document.getElementById('spotify-card');
+            if (!container) return;
+            
+            if (!spotifyData || !spotifyData.track) {
+                container.innerHTML = `
+                <div class="flex gap-2 items-center text-base leading-snug">
+                    <div class="w-16 h-16 md:w-20 md:h-20 flex-shrink-0">
+                        <img src="public/images/emptysong.jpg" alt="Spotify Album Art" class="w-16 h-16 md:w-20 md:h-20 object-cover object-center rounded-lg" />
+                    </div>
+                    <div>
+                        <p>Not Listening to Anything</p>
+                        <p class="opacity-80 flex items-center gap-1">
+                            <span class="w-4 h-4"><img src="public/images/spotify.png" alt="" class="w-4 h-4" /></span>
+                            Spotify
+                        </p>
+                    </div>
+                </div>`;
+                return;
+            }
+            
+            const track = spotifyData.track;
+            const albumArt = track.album?.images?.[0]?.url || 'public/images/emptysong.jpg';
+            const trackUrl = track.external_urls?.spotify || '#';
+            const trackName = track.name || '';
+            const albumName = track.album?.name || '';
+            const albumUrl = track.album?.external_urls?.spotify || '#';
+            
+            const artistsHtml = (track.artists || []).map((artist, i) => `
+                <a href="${artist.external_urls?.spotify || '#'}" target="_blank" rel="noopener noreferrer" class="border-b border-[#fff4] transition hover:border-white">${artist.name}</a>${i < track.artists.length - 1 ? ', ' : ''}
+            `).join('');
+            
+            if (spotifyData.isPlayingNow && !spotifyData.isPaused) {
+                const started = Date.now();
+                const progressMs = spotifyData.progessMs || 0;
+                
+                playbackInterval = setInterval(() => {
+                    const time = Math.min(progressMs + Date.now() - started, track.duration_ms || 0);
+                    const progressPercent = track.duration_ms ? (time / track.duration_ms) * 100 : 0;
+                    
+                    const progressLine = document.getElementById('spotify-progress-line');
+                    const progressText = document.getElementById('spotify-progress-text');
+                    
+                    if (progressLine) progressLine.style.width = `${progressPercent}%`;
+                    if (progressText) progressText.textContent = formatDuration(time);
+                }, 100);
+            }
+            
+            let progressSection = '';
+            if (spotifyData.isPlayingNow) {
+                const timeVal = spotifyData.progessMs || 0;
+                const percentVal = track.duration_ms ? (timeVal / track.duration_ms) * 100 : 0;
+                progressSection = `
+                <span class="block w-full max-w-sm mt-2">
+                    <span class="block h-0.5 rounded overflow-hidden bg-[#5e5e5e]">
+                        <span id="spotify-progress-line" class="block h-full bg-white" style="width: ${percentVal}%"></span>
+                    </span>
+                    <span class="flex items-center text-sm">
+                        <span id="spotify-progress-text" class="basis-full">${formatDuration(timeVal)}</span>
+                        <span class="basis-full text-right">${formatDuration(track.duration_ms || 0)}</span>
+                    </span>
+                </span>`;
+            } else {
+                progressSection = `
+                <p class="opacity-80 flex items-center gap-1">
+                    <span class="w-4 h-4"><img src="public/images/spotify.png" alt="" class="w-4 h-4" /></span>
+                    Last Played on Spotify
+                </p>`;
+            }
+            
+            container.innerHTML = `
+            <div class="flex gap-2 items-center text-base leading-snug">
+                <div class="w-16 h-16 md:w-20 md:h-20 flex-shrink-0">
+                    <img src="${albumArt}" alt="Spotify Album Art" class="w-16 h-16 md:w-20 md:h-20 object-cover object-center rounded-lg" />
+                </div>
+                <div class="basis-full">
+                    <p>
+                        <a href="${trackUrl}" target="_blank" rel="noopener noreferrer" class="font-bold border-b border-[#fff4] transition hover:border-white">${trackName}</a> by ${artistsHtml}
+                    </p>
+                    <p class="opacity-80">
+                        on <a href="${albumUrl}" target="_blank" rel="noopener noreferrer" class="border-b border-[#fff4] transition hover:border-white">${albumName}</a>
+                    </p>
+                    ${progressSection}
+                </div>
+            </div>`;
+        }
+        updateSpotify();
+        setInterval(updateSpotify, 5000);
+    </script>
+</body>
+</html>

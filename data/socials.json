@@ -1,0 +1,38 @@
+[
+    {
+        "name": "GitHub",
+        "image": "github.png",
+        "url": "https://github.com/Wiktorxd-1"
+    },
+    {
+        "name": "Twitter",
+        "image": "twitter.png",
+        "url": "https://twitter.com/Wiktorxd_1"
+    },
+    {
+        "name": "Spotify",
+        "image": "spotify.png",
+        "url": "https://open.spotify.com/user/31mt6pacnvurn6jv6ebxl234bpxm"
+    },
+    {
+        "name": "Reddit",
+        "image": "reddit.svg",
+        "url": "https://www.reddit.com/user/Wiktorxd_1"
+    },
+    {
+        "name": "Roblox",
+        "image": "roblox.svg",
+        "url": "https://www.roblox.com/users/1119400070"
+    },
+    {
+        "name": "Email",
+        "image": "gmail.svg",
+        "url": "mailto:wiktorxd1@gmail.com"
+    },
+    {
+        "name": "Steam",
+        "image": "steam.svg",
+        "url": "https://steamcommunity.com/id/Wiktorxd_1"
+        
+    }
+]

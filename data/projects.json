@@ -1,0 +1,91 @@
+[
+  {
+    "name": "Wiktorxd_1",
+    "description": "Small discord bot helping with small daily things (repo is currently private, will be public soon)",
+    "image": "/public/images/projects/discord_bot.png",
+    "url": "https://discord.com/oauth2/authorize?client_id=1235222783592497232",
+    "github": "https://github.com/Wiktorxd-1/Wiktorxd_1",
+    "stack": [
+      {
+        "name": "Discord.js",
+        "icon": "discordjs"
+      },
+      {
+        "name": "Node.js",
+        "icon": "nodejs"
+      },
+      {
+        "name": "Linux Systems",
+        "icon": "linux"
+      }
+    ]
+  },
+  {
+    "name": "Personal Website",
+    "description": "The website you're currently browsing :D",
+    "image": "/public/images/projects/website.png",
+    "url": "https://wiktorxd-1.dev/easteregg",
+    "stack": [
+      {
+        "name": "JavaScript",
+        "icon": "js"
+      },
+      {
+        "name": "HTML",
+        "icon": "html"
+      },
+      {
+        "name": "CSS",
+        "icon": "css"
+      },
+      {
+        "name": "PHP",
+        "icon": "php"
+      }
+    ]
+  },
+  {
+    "name": "BGSI Chances site",
+    "description": "Website for calculating chances for Bubble Gum Simulator Infinity",
+    "image": "/public/images/projects/bgsi_chances.png",
+    "url": "https://wiktorxd-1.github.io/bgsi-chances/",
+    "github": "https://github.com/Wiktorxd-1/bgsi-chances",
+    "discontinued": true,
+    "stack": [
+      {
+        "name": "JavaScript",
+        "icon": "js"
+      },
+      {
+        "name": "HTML",
+        "icon": "html"
+      },
+      {
+        "name": "CSS",
+        "icon": "css"
+      }
+    ]
+  },
+  {
+    "name": "Log Bot",
+    "description": "A bot for logging but with cool features most don't have!",
+    "image": "/public/images/projects/log_bot.png",
+    "url": "https://discord.com/oauth2/authorize?client_id=1418245833119236136",
+    "github": "https://github.com/Wiktorxd-1/log-bot",
+    "discontinued": true,
+    "stack": [
+      {
+        "name": "Discord.js",
+        "icon": "discordjs"
+      },
+      {
+        "name": "Node.js",
+        "icon": "nodejs"
+      },
+      {
+        "name": "Linux Systems",
+        "icon": "linux"
+      }
+    ]
+  }
+]
